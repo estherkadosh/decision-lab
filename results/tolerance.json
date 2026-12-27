@@ -1,0 +1,25 @@
+{
+ "world": "world.json",
+ "gamma": 0.1,
+ "rule": "stop when the largest change <= epsilon (1 - gamma) / gamma",
+ "rows": [
+  {
+   "epsilon": 0.001,
+   "sweeps": 5,
+   "route": 9,
+   "expected_steps": null
+  },
+  {
+   "epsilon": 1e-06,
+   "sweeps": 8,
+   "route": 9,
+   "expected_steps": null
+  },
+  {
+   "epsilon": 1e-09,
+   "sweeps": 11,
+   "route": 18,
+   "expected_steps": 22.5
+  }
+ ]
+}

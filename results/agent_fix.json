@@ -1,0 +1,20 @@
+{
+ "world": "world.json",
+ "p_success": 0.8,
+ "gamma": 0.9,
+ "seeds": 20,
+ "original": {
+  "solved": 20,
+  "episodes_median": 101.0,
+  "experience_median": 8288.0,
+  "final_expected_steps_median": 22.5,
+  "final_optimal": 18
+ },
+ "fixed": {
+  "solved": 20,
+  "episodes_median": 50.0,
+  "experience_median": 4136.0,
+  "final_expected_steps_median": 22.5,
+  "final_optimal": 18
+ }
+}

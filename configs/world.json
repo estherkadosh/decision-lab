@@ -1,0 +1,12 @@
+{
+  "description": "The original world: 10 by 10, six walls, one pit next to the goal column. Positions are 1-based.",
+  "grid_size": {"rows": 10, "cols": 10},
+  "step_reward": -1,
+  "goal_position": [10, 10],
+  "goal_reward": 100,
+  "init_position": [1, 1],
+  "pits": [{"position": [10, 8], "penalty": -100, "is_terminal": false}],
+  "walls": [[4, 4], [4, 5], [4, 6], [7, 3], [7, 4], [7, 5]],
+  "gamma": 0.9,
+  "transition_probabilities": {"success": 0.8, "slip_right": 0.0, "slip_left": 0.0, "stay": 0.2}
+}

@@ -1,0 +1,6116 @@
+{
+ "world": "world.json",
+ "agent": "Q-learning, GLIE exploration with R+ = 10, alpha(n) = 60 / (59 + n), goal value stored",
+ "best": "same expected steps and pit chance as value iteration with epsilon 1e-9 for the same p and gamma",
+ "original_stop": "greedy route reaches the goal with every move succeeding, checked every 50 episodes and every episode after 100",
+ "settings": [
+  {
+   "p_success": 1.0,
+   "gamma": 0.1,
+   "seeds": 20,
+   "episodes": 200,
+   "best_expected_steps": 18.0,
+   "reached_best": 20,
+   "episodes_to_best_median": 87.0,
+   "episodes_to_best_iqr": [
+    80.0,
+    94.5
+   ],
+   "experience_to_best_median": 6119.5,
+   "episodes_to_reach_median": 86.0,
+   "original_stop_median": 104.5,
+   "curve": [
+    {
+     "episode": 1,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 2,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 3,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 4,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 5,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 6,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 7,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 8,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 9,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 10,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 11,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 12,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 13,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 14,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 15,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 16,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 17,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 18,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 19,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 20,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 21,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 22,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 23,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 24,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 25,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 26,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 27,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 28,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 29,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 30,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 31,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 32,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 33,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 34,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 35,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 36,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 37,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 38,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 39,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 40,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 41,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 42,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 43,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 44,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 45,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 46,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 47,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 48,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 49,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 50,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 51,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 52,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 53,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 54,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 55,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 56,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 57,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 58,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 59,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 60,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 61,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 62,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 63,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 64,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 65,
+     "reaching": 1,
+     "at_best": 0
+    },
+    {
+     "episode": 66,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 67,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 68,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 69,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 70,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 71,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 72,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 73,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 74,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 75,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 76,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 77,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 78,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 79,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 80,
+     "reaching": 3,
+     "at_best": 3
+    },
+    {
+     "episode": 81,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 82,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 83,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 84,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 85,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 86,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 87,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 88,
+     "reaching": 3,
+     "at_best": 3
+    },
+    {
+     "episode": 89,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 90,
+     "reaching": 4,
+     "at_best": 4
+    },
+    {
+     "episode": 91,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 92,
+     "reaching": 1,
+     "at_best": 0
+    },
+    {
+     "episode": 93,
+     "reaching": 2,
+     "at_best": 1
+    },
+    {
+     "episode": 94,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 95,
+     "reaching": 2,
+     "at_best": 0
+    },
+    {
+     "episode": 96,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 97,
+     "reaching": 2,
+     "at_best": 1
+    },
+    {
+     "episode": 98,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 99,
+     "reaching": 3,
+     "at_best": 2
+    },
+    {
+     "episode": 100,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 101,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 102,
+     "reaching": 2,
+     "at_best": 1
+    },
+    {
+     "episode": 103,
+     "reaching": 4,
+     "at_best": 3
+    },
+    {
+     "episode": 104,
+     "reaching": 4,
+     "at_best": 4
+    },
+    {
+     "episode": 105,
+     "reaching": 5,
+     "at_best": 5
+    },
+    {
+     "episode": 106,
+     "reaching": 3,
+     "at_best": 2
+    },
+    {
+     "episode": 107,
+     "reaching": 4,
+     "at_best": 2
+    },
+    {
+     "episode": 108,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 109,
+     "reaching": 4,
+     "at_best": 4
+    },
+    {
+     "episode": 110,
+     "reaching": 4,
+     "at_best": 4
+    },
+    {
+     "episode": 111,
+     "reaching": 5,
+     "at_best": 5
+    },
+    {
+     "episode": 112,
+     "reaching": 3,
+     "at_best": 3
+    },
+    {
+     "episode": 113,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 114,
+     "reaching": 3,
+     "at_best": 3
+    },
+    {
+     "episode": 115,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 116,
+     "reaching": 6,
+     "at_best": 4
+    },
+    {
+     "episode": 117,
+     "reaching": 5,
+     "at_best": 5
+    },
+    {
+     "episode": 118,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 119,
+     "reaching": 4,
+     "at_best": 4
+    },
+    {
+     "episode": 120,
+     "reaching": 3,
+     "at_best": 2
+    },
+    {
+     "episode": 121,
+     "reaching": 3,
+     "at_best": 3
+    },
+    {
+     "episode": 122,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 123,
+     "reaching": 8,
+     "at_best": 8
+    },
+    {
+     "episode": 124,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 125,
+     "reaching": 4,
+     "at_best": 3
+    },
+    {
+     "episode": 126,
+     "reaching": 6,
+     "at_best": 6
+    },
+    {
+     "episode": 127,
+     "reaching": 3,
+     "at_best": 3
+    },
+    {
+     "episode": 128,
+     "reaching": 6,
+     "at_best": 5
+    },
+    {
+     "episode": 129,
+     "reaching": 3,
+     "at_best": 3
+    },
+    {
+     "episode": 130,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 131,
+     "reaching": 7,
+     "at_best": 6
+    },
+    {
+     "episode": 132,
+     "reaching": 9,
+     "at_best": 9
+    },
+    {
+     "episode": 133,
+     "reaching": 6,
+     "at_best": 6
+    },
+    {
+     "episode": 134,
+     "reaching": 4,
+     "at_best": 4
+    },
+    {
+     "episode": 135,
+     "reaching": 6,
+     "at_best": 6
+    },
+    {
+     "episode": 136,
+     "reaching": 6,
+     "at_best": 6
+    },
+    {
+     "episode": 137,
+     "reaching": 8,
+     "at_best": 8
+    },
+    {
+     "episode": 138,
+     "reaching": 4,
+     "at_best": 4
+    },
+    {
+     "episode": 139,
+     "reaching": 10,
+     "at_best": 10
+    },
+    {
+     "episode": 140,
+     "reaching": 5,
+     "at_best": 5
+    },
+    {
+     "episode": 141,
+     "reaching": 7,
+     "at_best": 5
+    },
+    {
+     "episode": 142,
+     "reaching": 9,
+     "at_best": 9
+    },
+    {
+     "episode": 143,
+     "reaching": 6,
+     "at_best": 6
+    },
+    {
+     "episode": 144,
+     "reaching": 8,
+     "at_best": 6
+    },
+    {
+     "episode": 145,
+     "reaching": 9,
+     "at_best": 9
+    },
+    {
+     "episode": 146,
+     "reaching": 12,
+     "at_best": 11
+    },
+    {
+     "episode": 147,
+     "reaching": 7,
+     "at_best": 6
+    },
+    {
+     "episode": 148,
+     "reaching": 9,
+     "at_best": 8
+    },
+    {
+     "episode": 149,
+     "reaching": 9,
+     "at_best": 9
+    },
+    {
+     "episode": 150,
+     "reaching": 11,
+     "at_best": 9
+    },
+    {
+     "episode": 151,
+     "reaching": 9,
+     "at_best": 8
+    },
+    {
+     "episode": 152,
+     "reaching": 10,
+     "at_best": 8
+    },
+    {
+     "episode": 153,
+     "reaching": 9,
+     "at_best": 8
+    },
+    {
+     "episode": 154,
+     "reaching": 9,
+     "at_best": 8
+    },
+    {
+     "episode": 155,
+     "reaching": 12,
+     "at_best": 11
+    },
+    {
+     "episode": 156,
+     "reaching": 11,
+     "at_best": 10
+    },
+    {
+     "episode": 157,
+     "reaching": 13,
+     "at_best": 12
+    },
+    {
+     "episode": 158,
+     "reaching": 8,
+     "at_best": 7
+    },
+    {
+     "episode": 159,
+     "reaching": 10,
+     "at_best": 10
+    },
+    {
+     "episode": 160,
+     "reaching": 10,
+     "at_best": 10
+    },
+    {
+     "episode": 161,
+     "reaching": 10,
+     "at_best": 10
+    },
+    {
+     "episode": 162,
+     "reaching": 9,
+     "at_best": 8
+    },
+    {
+     "episode": 163,
+     "reaching": 12,
+     "at_best": 12
+    },
+    {
+     "episode": 164,
+     "reaching": 11,
+     "at_best": 11
+    },
+    {
+     "episode": 165,
+     "reaching": 9,
+     "at_best": 8
+    },
+    {
+     "episode": 166,
+     "reaching": 11,
+     "at_best": 9
+    },
+    {
+     "episode": 167,
+     "reaching": 15,
+     "at_best": 15
+    },
+    {
+     "episode": 168,
+     "reaching": 12,
+     "at_best": 11
+    },
+    {
+     "episode": 169,
+     "reaching": 11,
+     "at_best": 10
+    },
+    {
+     "episode": 170,
+     "reaching": 15,
+     "at_best": 14
+    },
+    {
+     "episode": 171,
+     "reaching": 13,
+     "at_best": 13
+    },
+    {
+     "episode": 172,
+     "reaching": 11,
+     "at_best": 10
+    },
+    {
+     "episode": 173,
+     "reaching": 14,
+     "at_best": 14
+    },
+    {
+     "episode": 174,
+     "reaching": 16,
+     "at_best": 16
+    },
+    {
+     "episode": 175,
+     "reaching": 10,
+     "at_best": 9
+    },
+    {
+     "episode": 176,
+     "reaching": 11,
+     "at_best": 11
+    },
+    {
+     "episode": 177,
+     "reaching": 7,
+     "at_best": 7
+    },
+    {
+     "episode": 178,
+     "reaching": 12,
+     "at_best": 12
+    },
+    {
+     "episode": 179,
+     "reaching": 16,
+     "at_best": 16
+    },
+    {
+     "episode": 180,
+     "reaching": 12,
+     "at_best": 12
+    },
+    {
+     "episode": 181,
+     "reaching": 15,
+     "at_best": 15
+    },
+    {
+     "episode": 182,
+     "reaching": 15,
+     "at_best": 15
+    },
+    {
+     "episode": 183,
+     "reaching": 16,
+     "at_best": 16
+    },
+    {
+     "episode": 184,
+     "reaching": 15,
+     "at_best": 15
+    },
+    {
+     "episode": 185,
+     "reaching": 15,
+     "at_best": 14
+    },
+    {
+     "episode": 186,
+     "reaching": 15,
+     "at_best": 15
+    },
+    {
+     "episode": 187,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 188,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 189,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 190,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 191,
+     "reaching": 16,
+     "at_best": 16
+    },
+    {
+     "episode": 192,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 193,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 194,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 195,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 196,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 197,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 198,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 199,
+     "reaching": 18,
+     "at_best": 17
+    },
+    {
+     "episode": 200,
+     "reaching": 17,
+     "at_best": 17
+    }
+   ]
+  },
+  {
+   "p_success": 1.0,
+   "gamma": 0.5,
+   "seeds": 20,
+   "episodes": 200,
+   "best_expected_steps": 18.0,
+   "reached_best": 20,
+   "episodes_to_best_median": 49.5,
+   "episodes_to_best_iqr": [
+    45.0,
+    55.25
+   ],
+   "experience_to_best_median": 3682.5,
+   "episodes_to_reach_median": 45.5,
+   "original_stop_median": 100.0,
+   "curve": [
+    {
+     "episode": 1,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 2,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 3,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 4,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 5,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 6,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 7,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 8,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 9,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 10,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 11,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 12,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 13,
+     "reaching": 1,
+     "at_best": 0
+    },
+    {
+     "episode": 14,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 15,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 16,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 17,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 18,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 19,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 20,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 21,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 22,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 23,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 24,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 25,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 26,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 27,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 28,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 29,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 30,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 31,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 32,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 33,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 34,
+     "reaching": 2,
+     "at_best": 1
+    },
+    {
+     "episode": 35,
+     "reaching": 1,
+     "at_best": 0
+    },
+    {
+     "episode": 36,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 37,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 38,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 39,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 40,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 41,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 42,
+     "reaching": 1,
+     "at_best": 0
+    },
+    {
+     "episode": 43,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 44,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 45,
+     "reaching": 3,
+     "at_best": 3
+    },
+    {
+     "episode": 46,
+     "reaching": 2,
+     "at_best": 0
+    },
+    {
+     "episode": 47,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 48,
+     "reaching": 4,
+     "at_best": 4
+    },
+    {
+     "episode": 49,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 50,
+     "reaching": 3,
+     "at_best": 3
+    },
+    {
+     "episode": 51,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 52,
+     "reaching": 5,
+     "at_best": 5
+    },
+    {
+     "episode": 53,
+     "reaching": 5,
+     "at_best": 4
+    },
+    {
+     "episode": 54,
+     "reaching": 4,
+     "at_best": 2
+    },
+    {
+     "episode": 55,
+     "reaching": 3,
+     "at_best": 2
+    },
+    {
+     "episode": 56,
+     "reaching": 5,
+     "at_best": 5
+    },
+    {
+     "episode": 57,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 58,
+     "reaching": 5,
+     "at_best": 5
+    },
+    {
+     "episode": 59,
+     "reaching": 5,
+     "at_best": 4
+    },
+    {
+     "episode": 60,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 61,
+     "reaching": 5,
+     "at_best": 5
+    },
+    {
+     "episode": 62,
+     "reaching": 5,
+     "at_best": 5
+    },
+    {
+     "episode": 63,
+     "reaching": 8,
+     "at_best": 7
+    },
+    {
+     "episode": 64,
+     "reaching": 3,
+     "at_best": 3
+    },
+    {
+     "episode": 65,
+     "reaching": 3,
+     "at_best": 3
+    },
+    {
+     "episode": 66,
+     "reaching": 8,
+     "at_best": 6
+    },
+    {
+     "episode": 67,
+     "reaching": 3,
+     "at_best": 2
+    },
+    {
+     "episode": 68,
+     "reaching": 4,
+     "at_best": 4
+    },
+    {
+     "episode": 69,
+     "reaching": 5,
+     "at_best": 5
+    },
+    {
+     "episode": 70,
+     "reaching": 10,
+     "at_best": 10
+    },
+    {
+     "episode": 71,
+     "reaching": 10,
+     "at_best": 10
+    },
+    {
+     "episode": 72,
+     "reaching": 12,
+     "at_best": 11
+    },
+    {
+     "episode": 73,
+     "reaching": 10,
+     "at_best": 10
+    },
+    {
+     "episode": 74,
+     "reaching": 10,
+     "at_best": 10
+    },
+    {
+     "episode": 75,
+     "reaching": 10,
+     "at_best": 7
+    },
+    {
+     "episode": 76,
+     "reaching": 7,
+     "at_best": 7
+    },
+    {
+     "episode": 77,
+     "reaching": 7,
+     "at_best": 6
+    },
+    {
+     "episode": 78,
+     "reaching": 13,
+     "at_best": 13
+    },
+    {
+     "episode": 79,
+     "reaching": 9,
+     "at_best": 9
+    },
+    {
+     "episode": 80,
+     "reaching": 7,
+     "at_best": 6
+    },
+    {
+     "episode": 81,
+     "reaching": 7,
+     "at_best": 6
+    },
+    {
+     "episode": 82,
+     "reaching": 16,
+     "at_best": 14
+    },
+    {
+     "episode": 83,
+     "reaching": 15,
+     "at_best": 15
+    },
+    {
+     "episode": 84,
+     "reaching": 12,
+     "at_best": 10
+    },
+    {
+     "episode": 85,
+     "reaching": 13,
+     "at_best": 13
+    },
+    {
+     "episode": 86,
+     "reaching": 12,
+     "at_best": 11
+    },
+    {
+     "episode": 87,
+     "reaching": 15,
+     "at_best": 15
+    },
+    {
+     "episode": 88,
+     "reaching": 10,
+     "at_best": 10
+    },
+    {
+     "episode": 89,
+     "reaching": 16,
+     "at_best": 14
+    },
+    {
+     "episode": 90,
+     "reaching": 11,
+     "at_best": 11
+    },
+    {
+     "episode": 91,
+     "reaching": 11,
+     "at_best": 10
+    },
+    {
+     "episode": 92,
+     "reaching": 13,
+     "at_best": 13
+    },
+    {
+     "episode": 93,
+     "reaching": 11,
+     "at_best": 11
+    },
+    {
+     "episode": 94,
+     "reaching": 15,
+     "at_best": 15
+    },
+    {
+     "episode": 95,
+     "reaching": 15,
+     "at_best": 14
+    },
+    {
+     "episode": 96,
+     "reaching": 14,
+     "at_best": 14
+    },
+    {
+     "episode": 97,
+     "reaching": 13,
+     "at_best": 13
+    },
+    {
+     "episode": 98,
+     "reaching": 15,
+     "at_best": 15
+    },
+    {
+     "episode": 99,
+     "reaching": 15,
+     "at_best": 15
+    },
+    {
+     "episode": 100,
+     "reaching": 16,
+     "at_best": 16
+    },
+    {
+     "episode": 101,
+     "reaching": 15,
+     "at_best": 15
+    },
+    {
+     "episode": 102,
+     "reaching": 15,
+     "at_best": 14
+    },
+    {
+     "episode": 103,
+     "reaching": 16,
+     "at_best": 16
+    },
+    {
+     "episode": 104,
+     "reaching": 14,
+     "at_best": 14
+    },
+    {
+     "episode": 105,
+     "reaching": 13,
+     "at_best": 13
+    },
+    {
+     "episode": 106,
+     "reaching": 15,
+     "at_best": 15
+    },
+    {
+     "episode": 107,
+     "reaching": 16,
+     "at_best": 16
+    },
+    {
+     "episode": 108,
+     "reaching": 14,
+     "at_best": 14
+    },
+    {
+     "episode": 109,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 110,
+     "reaching": 16,
+     "at_best": 16
+    },
+    {
+     "episode": 111,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 112,
+     "reaching": 15,
+     "at_best": 15
+    },
+    {
+     "episode": 113,
+     "reaching": 18,
+     "at_best": 17
+    },
+    {
+     "episode": 114,
+     "reaching": 14,
+     "at_best": 14
+    },
+    {
+     "episode": 115,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 116,
+     "reaching": 16,
+     "at_best": 15
+    },
+    {
+     "episode": 117,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 118,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 119,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 120,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 121,
+     "reaching": 17,
+     "at_best": 16
+    },
+    {
+     "episode": 122,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 123,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 124,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 125,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 126,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 127,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 128,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 129,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 130,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 131,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 132,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 133,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 134,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 135,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 136,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 137,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 138,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 139,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 140,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 141,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 142,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 143,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 144,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 145,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 146,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 147,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 148,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 149,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 150,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 151,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 152,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 153,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 154,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 155,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 156,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 157,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 158,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 159,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 160,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 161,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 162,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 163,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 164,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 165,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 166,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 167,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 168,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 169,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 170,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 171,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 172,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 173,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 174,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 175,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 176,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 177,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 178,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 179,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 180,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 181,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 182,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 183,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 184,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 185,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 186,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 187,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 188,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 189,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 190,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 191,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 192,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 193,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 194,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 195,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 196,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 197,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 198,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 199,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 200,
+     "reaching": 20,
+     "at_best": 20
+    }
+   ]
+  },
+  {
+   "p_success": 1.0,
+   "gamma": 0.9,
+   "seeds": 20,
+   "episodes": 200,
+   "best_expected_steps": 18.0,
+   "reached_best": 19,
+   "episodes_to_best_median": 41,
+   "episodes_to_best_iqr": [
+    39.0,
+    46.0
+   ],
+   "experience_to_best_median": 3342,
+   "episodes_to_reach_median": 40.0,
+   "original_stop_median": 50.0,
+   "curve": [
+    {
+     "episode": 1,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 2,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 3,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 4,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 5,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 6,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 7,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 8,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 9,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 10,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 11,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 12,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 13,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 14,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 15,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 16,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 17,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 18,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 19,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 20,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 21,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 22,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 23,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 24,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 25,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 26,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 27,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 28,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 29,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 30,
+     "reaching": 1,
+     "at_best": 0
+    },
+    {
+     "episode": 31,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 32,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 33,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 34,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 35,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 36,
+     "reaching": 3,
+     "at_best": 2
+    },
+    {
+     "episode": 37,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 38,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 39,
+     "reaching": 3,
+     "at_best": 2
+    },
+    {
+     "episode": 40,
+     "reaching": 4,
+     "at_best": 4
+    },
+    {
+     "episode": 41,
+     "reaching": 3,
+     "at_best": 3
+    },
+    {
+     "episode": 42,
+     "reaching": 5,
+     "at_best": 4
+    },
+    {
+     "episode": 43,
+     "reaching": 4,
+     "at_best": 3
+    },
+    {
+     "episode": 44,
+     "reaching": 6,
+     "at_best": 6
+    },
+    {
+     "episode": 45,
+     "reaching": 7,
+     "at_best": 6
+    },
+    {
+     "episode": 46,
+     "reaching": 9,
+     "at_best": 9
+    },
+    {
+     "episode": 47,
+     "reaching": 10,
+     "at_best": 9
+    },
+    {
+     "episode": 48,
+     "reaching": 13,
+     "at_best": 12
+    },
+    {
+     "episode": 49,
+     "reaching": 11,
+     "at_best": 11
+    },
+    {
+     "episode": 50,
+     "reaching": 14,
+     "at_best": 14
+    },
+    {
+     "episode": 51,
+     "reaching": 14,
+     "at_best": 14
+    },
+    {
+     "episode": 52,
+     "reaching": 14,
+     "at_best": 13
+    },
+    {
+     "episode": 53,
+     "reaching": 18,
+     "at_best": 16
+    },
+    {
+     "episode": 54,
+     "reaching": 19,
+     "at_best": 17
+    },
+    {
+     "episode": 55,
+     "reaching": 19,
+     "at_best": 17
+    },
+    {
+     "episode": 56,
+     "reaching": 19,
+     "at_best": 16
+    },
+    {
+     "episode": 57,
+     "reaching": 19,
+     "at_best": 17
+    },
+    {
+     "episode": 58,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 59,
+     "reaching": 19,
+     "at_best": 17
+    },
+    {
+     "episode": 60,
+     "reaching": 19,
+     "at_best": 17
+    },
+    {
+     "episode": 61,
+     "reaching": 19,
+     "at_best": 17
+    },
+    {
+     "episode": 62,
+     "reaching": 19,
+     "at_best": 17
+    },
+    {
+     "episode": 63,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 64,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 65,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 66,
+     "reaching": 19,
+     "at_best": 17
+    },
+    {
+     "episode": 67,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 68,
+     "reaching": 19,
+     "at_best": 17
+    },
+    {
+     "episode": 69,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 70,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 71,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 72,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 73,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 74,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 75,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 76,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 77,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 78,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 79,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 80,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 81,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 82,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 83,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 84,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 85,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 86,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 87,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 88,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 89,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 90,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 91,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 92,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 93,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 94,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 95,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 96,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 97,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 98,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 99,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 100,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 101,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 102,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 103,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 104,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 105,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 106,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 107,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 108,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 109,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 110,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 111,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 112,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 113,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 114,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 115,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 116,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 117,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 118,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 119,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 120,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 121,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 122,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 123,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 124,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 125,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 126,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 127,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 128,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 129,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 130,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 131,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 132,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 133,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 134,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 135,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 136,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 137,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 138,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 139,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 140,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 141,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 142,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 143,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 144,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 145,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 146,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 147,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 148,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 149,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 150,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 151,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 152,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 153,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 154,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 155,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 156,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 157,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 158,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 159,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 160,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 161,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 162,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 163,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 164,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 165,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 166,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 167,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 168,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 169,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 170,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 171,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 172,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 173,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 174,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 175,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 176,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 177,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 178,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 179,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 180,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 181,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 182,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 183,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 184,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 185,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 186,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 187,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 188,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 189,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 190,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 191,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 192,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 193,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 194,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 195,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 196,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 197,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 198,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 199,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 200,
+     "reaching": 20,
+     "at_best": 18
+    }
+   ]
+  },
+  {
+   "p_success": 0.8,
+   "gamma": 0.1,
+   "seeds": 20,
+   "episodes": 200,
+   "best_expected_steps": 22.5,
+   "reached_best": 20,
+   "episodes_to_best_median": 69.0,
+   "episodes_to_best_iqr": [
+    65.0,
+    79.75
+   ],
+   "experience_to_best_median": 6917.0,
+   "episodes_to_reach_median": 66.5,
+   "original_stop_median": 101.0,
+   "curve": [
+    {
+     "episode": 1,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 2,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 3,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 4,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 5,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 6,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 7,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 8,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 9,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 10,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 11,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 12,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 13,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 14,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 15,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 16,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 17,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 18,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 19,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 20,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 21,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 22,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 23,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 24,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 25,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 26,
+     "reaching": 1,
+     "at_best": 0
+    },
+    {
+     "episode": 27,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 28,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 29,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 30,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 31,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 32,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 33,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 34,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 35,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 36,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 37,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 38,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 39,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 40,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 41,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 42,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 43,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 44,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 45,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 46,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 47,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 48,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 49,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 50,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 51,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 52,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 53,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 54,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 55,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 56,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 57,
+     "reaching": 1,
+     "at_best": 0
+    },
+    {
+     "episode": 58,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 59,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 60,
+     "reaching": 1,
+     "at_best": 0
+    },
+    {
+     "episode": 61,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 62,
+     "reaching": 1,
+     "at_best": 0
+    },
+    {
+     "episode": 63,
+     "reaching": 2,
+     "at_best": 0
+    },
+    {
+     "episode": 64,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 65,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 66,
+     "reaching": 2,
+     "at_best": 1
+    },
+    {
+     "episode": 67,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 68,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 69,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 70,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 71,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 72,
+     "reaching": 2,
+     "at_best": 1
+    },
+    {
+     "episode": 73,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 74,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 75,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 76,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 77,
+     "reaching": 4,
+     "at_best": 4
+    },
+    {
+     "episode": 78,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 79,
+     "reaching": 2,
+     "at_best": 1
+    },
+    {
+     "episode": 80,
+     "reaching": 6,
+     "at_best": 4
+    },
+    {
+     "episode": 81,
+     "reaching": 2,
+     "at_best": 1
+    },
+    {
+     "episode": 82,
+     "reaching": 2,
+     "at_best": 1
+    },
+    {
+     "episode": 83,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 84,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 85,
+     "reaching": 2,
+     "at_best": 1
+    },
+    {
+     "episode": 86,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 87,
+     "reaching": 6,
+     "at_best": 6
+    },
+    {
+     "episode": 88,
+     "reaching": 5,
+     "at_best": 4
+    },
+    {
+     "episode": 89,
+     "reaching": 4,
+     "at_best": 4
+    },
+    {
+     "episode": 90,
+     "reaching": 5,
+     "at_best": 5
+    },
+    {
+     "episode": 91,
+     "reaching": 6,
+     "at_best": 6
+    },
+    {
+     "episode": 92,
+     "reaching": 4,
+     "at_best": 3
+    },
+    {
+     "episode": 93,
+     "reaching": 4,
+     "at_best": 4
+    },
+    {
+     "episode": 94,
+     "reaching": 3,
+     "at_best": 3
+    },
+    {
+     "episode": 95,
+     "reaching": 3,
+     "at_best": 3
+    },
+    {
+     "episode": 96,
+     "reaching": 4,
+     "at_best": 4
+    },
+    {
+     "episode": 97,
+     "reaching": 7,
+     "at_best": 7
+    },
+    {
+     "episode": 98,
+     "reaching": 8,
+     "at_best": 8
+    },
+    {
+     "episode": 99,
+     "reaching": 7,
+     "at_best": 6
+    },
+    {
+     "episode": 100,
+     "reaching": 5,
+     "at_best": 5
+    },
+    {
+     "episode": 101,
+     "reaching": 9,
+     "at_best": 9
+    },
+    {
+     "episode": 102,
+     "reaching": 9,
+     "at_best": 9
+    },
+    {
+     "episode": 103,
+     "reaching": 4,
+     "at_best": 4
+    },
+    {
+     "episode": 104,
+     "reaching": 6,
+     "at_best": 6
+    },
+    {
+     "episode": 105,
+     "reaching": 5,
+     "at_best": 5
+    },
+    {
+     "episode": 106,
+     "reaching": 13,
+     "at_best": 13
+    },
+    {
+     "episode": 107,
+     "reaching": 10,
+     "at_best": 10
+    },
+    {
+     "episode": 108,
+     "reaching": 9,
+     "at_best": 9
+    },
+    {
+     "episode": 109,
+     "reaching": 8,
+     "at_best": 8
+    },
+    {
+     "episode": 110,
+     "reaching": 9,
+     "at_best": 9
+    },
+    {
+     "episode": 111,
+     "reaching": 11,
+     "at_best": 11
+    },
+    {
+     "episode": 112,
+     "reaching": 10,
+     "at_best": 10
+    },
+    {
+     "episode": 113,
+     "reaching": 9,
+     "at_best": 8
+    },
+    {
+     "episode": 114,
+     "reaching": 13,
+     "at_best": 12
+    },
+    {
+     "episode": 115,
+     "reaching": 10,
+     "at_best": 10
+    },
+    {
+     "episode": 116,
+     "reaching": 12,
+     "at_best": 11
+    },
+    {
+     "episode": 117,
+     "reaching": 15,
+     "at_best": 14
+    },
+    {
+     "episode": 118,
+     "reaching": 11,
+     "at_best": 11
+    },
+    {
+     "episode": 119,
+     "reaching": 11,
+     "at_best": 11
+    },
+    {
+     "episode": 120,
+     "reaching": 14,
+     "at_best": 14
+    },
+    {
+     "episode": 121,
+     "reaching": 13,
+     "at_best": 13
+    },
+    {
+     "episode": 122,
+     "reaching": 11,
+     "at_best": 10
+    },
+    {
+     "episode": 123,
+     "reaching": 11,
+     "at_best": 11
+    },
+    {
+     "episode": 124,
+     "reaching": 11,
+     "at_best": 11
+    },
+    {
+     "episode": 125,
+     "reaching": 14,
+     "at_best": 14
+    },
+    {
+     "episode": 126,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 127,
+     "reaching": 14,
+     "at_best": 13
+    },
+    {
+     "episode": 128,
+     "reaching": 18,
+     "at_best": 17
+    },
+    {
+     "episode": 129,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 130,
+     "reaching": 15,
+     "at_best": 14
+    },
+    {
+     "episode": 131,
+     "reaching": 14,
+     "at_best": 14
+    },
+    {
+     "episode": 132,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 133,
+     "reaching": 17,
+     "at_best": 16
+    },
+    {
+     "episode": 134,
+     "reaching": 15,
+     "at_best": 15
+    },
+    {
+     "episode": 135,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 136,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 137,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 138,
+     "reaching": 16,
+     "at_best": 16
+    },
+    {
+     "episode": 139,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 140,
+     "reaching": 17,
+     "at_best": 16
+    },
+    {
+     "episode": 141,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 142,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 143,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 144,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 145,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 146,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 147,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 148,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 149,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 150,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 151,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 152,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 153,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 154,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 155,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 156,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 157,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 158,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 159,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 160,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 161,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 162,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 163,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 164,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 165,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 166,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 167,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 168,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 169,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 170,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 171,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 172,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 173,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 174,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 175,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 176,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 177,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 178,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 179,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 180,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 181,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 182,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 183,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 184,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 185,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 186,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 187,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 188,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 189,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 190,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 191,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 192,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 193,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 194,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 195,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 196,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 197,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 198,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 199,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 200,
+     "reaching": 20,
+     "at_best": 20
+    }
+   ]
+  },
+  {
+   "p_success": 0.8,
+   "gamma": 0.5,
+   "seeds": 20,
+   "episodes": 200,
+   "best_expected_steps": 22.5,
+   "reached_best": 20,
+   "episodes_to_best_median": 51.0,
+   "episodes_to_best_iqr": [
+    45.0,
+    57.25
+   ],
+   "experience_to_best_median": 4679.0,
+   "episodes_to_reach_median": 48.0,
+   "original_stop_median": 100.0,
+   "curve": [
+    {
+     "episode": 1,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 2,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 3,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 4,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 5,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 6,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 7,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 8,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 9,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 10,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 11,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 12,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 13,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 14,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 15,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 16,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 17,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 18,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 19,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 20,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 21,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 22,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 23,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 24,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 25,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 26,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 27,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 28,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 29,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 30,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 31,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 32,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 33,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 34,
+     "reaching": 1,
+     "at_best": 0
+    },
+    {
+     "episode": 35,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 36,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 37,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 38,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 39,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 40,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 41,
+     "reaching": 2,
+     "at_best": 1
+    },
+    {
+     "episode": 42,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 43,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 44,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 45,
+     "reaching": 5,
+     "at_best": 3
+    },
+    {
+     "episode": 46,
+     "reaching": 3,
+     "at_best": 3
+    },
+    {
+     "episode": 47,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 48,
+     "reaching": 2,
+     "at_best": 1
+    },
+    {
+     "episode": 49,
+     "reaching": 3,
+     "at_best": 2
+    },
+    {
+     "episode": 50,
+     "reaching": 2,
+     "at_best": 2
+    },
+    {
+     "episode": 51,
+     "reaching": 3,
+     "at_best": 2
+    },
+    {
+     "episode": 52,
+     "reaching": 4,
+     "at_best": 3
+    },
+    {
+     "episode": 53,
+     "reaching": 5,
+     "at_best": 3
+    },
+    {
+     "episode": 54,
+     "reaching": 6,
+     "at_best": 3
+    },
+    {
+     "episode": 55,
+     "reaching": 7,
+     "at_best": 6
+    },
+    {
+     "episode": 56,
+     "reaching": 3,
+     "at_best": 2
+    },
+    {
+     "episode": 57,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 58,
+     "reaching": 7,
+     "at_best": 7
+    },
+    {
+     "episode": 59,
+     "reaching": 6,
+     "at_best": 6
+    },
+    {
+     "episode": 60,
+     "reaching": 6,
+     "at_best": 6
+    },
+    {
+     "episode": 61,
+     "reaching": 10,
+     "at_best": 10
+    },
+    {
+     "episode": 62,
+     "reaching": 9,
+     "at_best": 8
+    },
+    {
+     "episode": 63,
+     "reaching": 5,
+     "at_best": 5
+    },
+    {
+     "episode": 64,
+     "reaching": 9,
+     "at_best": 8
+    },
+    {
+     "episode": 65,
+     "reaching": 7,
+     "at_best": 7
+    },
+    {
+     "episode": 66,
+     "reaching": 9,
+     "at_best": 9
+    },
+    {
+     "episode": 67,
+     "reaching": 10,
+     "at_best": 10
+    },
+    {
+     "episode": 68,
+     "reaching": 9,
+     "at_best": 9
+    },
+    {
+     "episode": 69,
+     "reaching": 10,
+     "at_best": 9
+    },
+    {
+     "episode": 70,
+     "reaching": 10,
+     "at_best": 10
+    },
+    {
+     "episode": 71,
+     "reaching": 12,
+     "at_best": 11
+    },
+    {
+     "episode": 72,
+     "reaching": 10,
+     "at_best": 10
+    },
+    {
+     "episode": 73,
+     "reaching": 11,
+     "at_best": 10
+    },
+    {
+     "episode": 74,
+     "reaching": 8,
+     "at_best": 8
+    },
+    {
+     "episode": 75,
+     "reaching": 14,
+     "at_best": 14
+    },
+    {
+     "episode": 76,
+     "reaching": 13,
+     "at_best": 13
+    },
+    {
+     "episode": 77,
+     "reaching": 11,
+     "at_best": 11
+    },
+    {
+     "episode": 78,
+     "reaching": 17,
+     "at_best": 16
+    },
+    {
+     "episode": 79,
+     "reaching": 15,
+     "at_best": 14
+    },
+    {
+     "episode": 80,
+     "reaching": 15,
+     "at_best": 15
+    },
+    {
+     "episode": 81,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 82,
+     "reaching": 16,
+     "at_best": 16
+    },
+    {
+     "episode": 83,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 84,
+     "reaching": 12,
+     "at_best": 12
+    },
+    {
+     "episode": 85,
+     "reaching": 16,
+     "at_best": 16
+    },
+    {
+     "episode": 86,
+     "reaching": 16,
+     "at_best": 16
+    },
+    {
+     "episode": 87,
+     "reaching": 16,
+     "at_best": 14
+    },
+    {
+     "episode": 88,
+     "reaching": 19,
+     "at_best": 18
+    },
+    {
+     "episode": 89,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 90,
+     "reaching": 16,
+     "at_best": 16
+    },
+    {
+     "episode": 91,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 92,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 93,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 94,
+     "reaching": 15,
+     "at_best": 15
+    },
+    {
+     "episode": 95,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 96,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 97,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 98,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 99,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 100,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 101,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 102,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 103,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 104,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 105,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 106,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 107,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 108,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 109,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 110,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 111,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 112,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 113,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 114,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 115,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 116,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 117,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 118,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 119,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 120,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 121,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 122,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 123,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 124,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 125,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 126,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 127,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 128,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 129,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 130,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 131,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 132,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 133,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 134,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 135,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 136,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 137,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 138,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 139,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 140,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 141,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 142,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 143,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 144,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 145,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 146,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 147,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 148,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 149,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 150,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 151,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 152,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 153,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 154,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 155,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 156,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 157,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 158,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 159,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 160,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 161,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 162,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 163,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 164,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 165,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 166,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 167,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 168,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 169,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 170,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 171,
+     "reaching": 17,
+     "at_best": 17
+    },
+    {
+     "episode": 172,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 173,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 174,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 175,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 176,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 177,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 178,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 179,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 180,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 181,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 182,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 183,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 184,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 185,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 186,
+     "reaching": 18,
+     "at_best": 18
+    },
+    {
+     "episode": 187,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 188,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 189,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 190,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 191,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 192,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 193,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 194,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 195,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 196,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 197,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 198,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 199,
+     "reaching": 20,
+     "at_best": 20
+    },
+    {
+     "episode": 200,
+     "reaching": 20,
+     "at_best": 20
+    }
+   ]
+  },
+  {
+   "p_success": 0.8,
+   "gamma": 0.9,
+   "seeds": 20,
+   "episodes": 200,
+   "best_expected_steps": 22.5,
+   "reached_best": 20,
+   "episodes_to_best_median": 36.0,
+   "episodes_to_best_iqr": [
+    33.0,
+    38.75
+   ],
+   "experience_to_best_median": 3677.5,
+   "episodes_to_reach_median": 35.0,
+   "original_stop_median": 50.0,
+   "curve": [
+    {
+     "episode": 1,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 2,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 3,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 4,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 5,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 6,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 7,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 8,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 9,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 10,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 11,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 12,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 13,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 14,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 15,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 16,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 17,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 18,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 19,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 20,
+     "reaching": 1,
+     "at_best": 0
+    },
+    {
+     "episode": 21,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 22,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 23,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 24,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 25,
+     "reaching": 1,
+     "at_best": 0
+    },
+    {
+     "episode": 26,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 27,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 28,
+     "reaching": 0,
+     "at_best": 0
+    },
+    {
+     "episode": 29,
+     "reaching": 1,
+     "at_best": 0
+    },
+    {
+     "episode": 30,
+     "reaching": 1,
+     "at_best": 1
+    },
+    {
+     "episode": 31,
+     "reaching": 3,
+     "at_best": 2
+    },
+    {
+     "episode": 32,
+     "reaching": 2,
+     "at_best": 1
+    },
+    {
+     "episode": 33,
+     "reaching": 3,
+     "at_best": 3
+    },
+    {
+     "episode": 34,
+     "reaching": 2,
+     "at_best": 1
+    },
+    {
+     "episode": 35,
+     "reaching": 6,
+     "at_best": 4
+    },
+    {
+     "episode": 36,
+     "reaching": 7,
+     "at_best": 5
+    },
+    {
+     "episode": 37,
+     "reaching": 6,
+     "at_best": 4
+    },
+    {
+     "episode": 38,
+     "reaching": 8,
+     "at_best": 6
+    },
+    {
+     "episode": 39,
+     "reaching": 10,
+     "at_best": 9
+    },
+    {
+     "episode": 40,
+     "reaching": 12,
+     "at_best": 9
+    },
+    {
+     "episode": 41,
+     "reaching": 8,
+     "at_best": 6
+    },
+    {
+     "episode": 42,
+     "reaching": 12,
+     "at_best": 10
+    },
+    {
+     "episode": 43,
+     "reaching": 13,
+     "at_best": 12
+    },
+    {
+     "episode": 44,
+     "reaching": 16,
+     "at_best": 15
+    },
+    {
+     "episode": 45,
+     "reaching": 17,
+     "at_best": 16
+    },
+    {
+     "episode": 46,
+     "reaching": 15,
+     "at_best": 14
+    },
+    {
+     "episode": 47,
+     "reaching": 16,
+     "at_best": 15
+    },
+    {
+     "episode": 48,
+     "reaching": 18,
+     "at_best": 17
+    },
+    {
+     "episode": 49,
+     "reaching": 19,
+     "at_best": 17
+    },
+    {
+     "episode": 50,
+     "reaching": 19,
+     "at_best": 17
+    },
+    {
+     "episode": 51,
+     "reaching": 19,
+     "at_best": 18
+    },
+    {
+     "episode": 52,
+     "reaching": 19,
+     "at_best": 17
+    },
+    {
+     "episode": 53,
+     "reaching": 19,
+     "at_best": 17
+    },
+    {
+     "episode": 54,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 55,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 56,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 57,
+     "reaching": 20,
+     "at_best": 18
+    },
+    {
+     "episode": 58,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 59,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 60,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 61,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 62,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 63,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 64,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 65,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 66,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 67,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 68,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 69,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 70,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 71,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 72,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 73,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 74,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 75,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 76,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 77,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 78,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 79,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 80,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 81,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 82,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 83,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 84,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 85,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 86,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 87,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 88,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 89,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 90,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 91,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 92,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 93,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 94,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 95,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 96,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 97,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 98,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 99,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 100,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 101,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 102,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 103,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 104,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 105,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 106,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 107,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 108,
+     "reaching": 19,
+     "at_best": 18
+    },
+    {
+     "episode": 109,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 110,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 111,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 112,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 113,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 114,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 115,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 116,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 117,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 118,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 119,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 120,
+     "reaching": 19,
+     "at_best": 18
+    },
+    {
+     "episode": 121,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 122,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 123,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 124,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 125,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 126,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 127,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 128,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 129,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 130,
+     "reaching": 19,
+     "at_best": 19
+    },
+    {
+     "episode": 131,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 132,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 133,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 134,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 135,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 136,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 137,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 138,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 139,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 140,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 141,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 142,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 143,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 144,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 145,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 146,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 147,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 148,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 149,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 150,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 151,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 152,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 153,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 154,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 155,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 156,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 157,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 158,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 159,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 160,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 161,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 162,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 163,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 164,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 165,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 166,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 167,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 168,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 169,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 170,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 171,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 172,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 173,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 174,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 175,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 176,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 177,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 178,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 179,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 180,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 181,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 182,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 183,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 184,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 185,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 186,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 187,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 188,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 189,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 190,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 191,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 192,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 193,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 194,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 195,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 196,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 197,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 198,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 199,
+     "reaching": 20,
+     "at_best": 19
+    },
+    {
+     "episode": 200,
+     "reaching": 20,
+     "at_best": 19
+    }
+   ]
+  }
+ ]
+}

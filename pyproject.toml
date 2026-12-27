@@ -1,0 +1,30 @@
+[project]
+name = "decision-lab"
+version = "0.1.0"
+description = "Plan with a model or learn without one: value iteration and Q-learning on grid worlds, measured exactly."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Esther Kadosh" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["decision_lab"]
+
+[tool.ruff]
+line-length = 150
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
