@@ -81,6 +81,25 @@ def pit_probability(mdp, policy, start=None):
     return 0.0 if (start or mdp.start) in mdp.terminals else v[start or mdp.start]
 
 
+def expected_return(mdp, policy, gamma=1.0, start=None):
+    """Expected sum of rewards from the start (every step, every pit visit, the goal). gamma=1 is undiscounted."""
+    if gamma == 1.0 and not reaches(mdp, policy, noisy=True):
+        return float("-inf")
+    cells = sorted(reachable(mdp, policy, start))
+    v = {s: 0.0 for s in mdp.states}
+    for _ in range(200_000):
+        delta = 0.0
+        for s in cells:
+            if s in mdp.terminals or policy.get(s) is None:
+                continue
+            new = sum(p * (mdp.R(s1) + gamma * v[s1]) for p, s1 in mdp.T(s, policy[s]))
+            delta = max(delta, abs(new - v[s]))
+            v[s] = new
+        if delta < 1e-10:
+            break
+    return v[start or mdp.start]
+
+
 def reaches(mdp, policy, noisy=False):
     """Can the goal be reached from the start under the policy? noisy=True follows every possible move."""
     seen, todo = set(), [mdp.start]

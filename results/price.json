@@ -1,0 +1,195 @@
+{
+ "world": "cliff.json",
+ "reward": "-1 per move, -100 per pit visit (the agent goes on), +100 at the goal",
+ "price": "expected undiscounted reward of the planner that knows the slip rate minus that of the one that assumes none",
+ "price_discounted": "the same with gamma 0.9, the quantity both planners maximise",
+ "rows": [
+  {
+   "slip": 0.0,
+   "aware_return": 89.0,
+   "naive_return": 89.0,
+   "price": 0.0,
+   "aware_discounted": 28.0059,
+   "naive_discounted": 28.0059,
+   "price_discounted": 0.0,
+   "aware_steps": 11.0,
+   "naive_steps": 11.0
+  },
+  {
+   "slip": 0.025,
+   "aware_return": 77.406,
+   "naive_return": 77.406,
+   "price": -0.0,
+   "aware_discounted": 19.4047,
+   "naive_discounted": 19.4045,
+   "price_discounted": 0.0002,
+   "aware_steps": 11.482,
+   "naive_steps": 11.4821
+  },
+  {
+   "slip": 0.05,
+   "aware_return": 65.9471,
+   "naive_return": 65.9478,
+   "price": -0.0007,
+   "aware_discounted": 11.0173,
+   "naive_discounted": 11.0161,
+   "price_discounted": 0.0012,
+   "aware_steps": 11.9802,
+   "naive_steps": 11.9809
+  },
+  {
+   "slip": 0.075,
+   "aware_return": 78.6898,
+   "naive_return": 54.458,
+   "price": 24.2318,
+   "aware_discounted": 12.1141,
+   "naive_discounted": 2.768,
+   "price_discounted": 9.3461,
+   "aware_steps": 14.2887,
+   "naive_steps": 12.5002
+  },
+  {
+   "slip": 0.1,
+   "aware_return": 77.0256,
+   "naive_return": 42.79,
+   "price": 34.2356,
+   "aware_discounted": 9.271,
+   "naive_discounted": -5.3995,
+   "price_discounted": 14.6706,
+   "aware_steps": 14.9873,
+   "naive_steps": 13.0439
+  },
+  {
+   "slip": 0.125,
+   "aware_return": 73.5601,
+   "naive_return": 30.8103,
+   "price": 42.7499,
+   "aware_discounted": 6.05,
+   "naive_discounted": -13.5367,
+   "price_discounted": 19.5866,
+   "aware_steps": 15.5521,
+   "naive_steps": 13.6155
+  },
+  {
+   "slip": 0.15,
+   "aware_return": 71.2654,
+   "naive_return": 18.3925,
+   "price": 52.873,
+   "aware_discounted": 2.9991,
+   "naive_discounted": -21.6858,
+   "price_discounted": 24.6849,
+   "aware_steps": 16.2669,
+   "naive_steps": 14.2192
+  },
+  {
+   "slip": 0.175,
+   "aware_return": 67.5053,
+   "naive_return": 5.4123,
+   "price": 62.093,
+   "aware_discounted": -0.3333,
+   "naive_discounted": -29.8835,
+   "price_discounted": 29.5502,
+   "aware_steps": 16.9171,
+   "naive_steps": 14.859
+  },
+  {
+   "slip": 0.2,
+   "aware_return": 65.3627,
+   "naive_return": -8.2567,
+   "price": 73.6193,
+   "aware_discounted": -3.4611,
+   "naive_discounted": -38.1622,
+   "price_discounted": 34.701,
+   "aware_steps": 17.7597,
+   "naive_steps": 15.5393
+  },
+  {
+   "slip": 0.225,
+   "aware_return": 68.2246,
+   "naive_return": -22.7471,
+   "price": 90.9717,
+   "aware_discounted": -0.1889,
+   "naive_discounted": -46.5507,
+   "price_discounted": 46.3618,
+   "aware_steps": 26.2769,
+   "naive_steps": 16.265
+  },
+  {
+   "slip": 0.25,
+   "aware_return": 66.853,
+   "naive_return": -38.2015,
+   "price": 105.0546,
+   "aware_discounted": -0.542,
+   "naive_discounted": -55.0757,
+   "price_discounted": 54.5337,
+   "aware_steps": 26.17,
+   "naive_steps": 17.0414
+  },
+  {
+   "slip": 0.275,
+   "aware_return": 65.0173,
+   "naive_return": -54.7766,
+   "price": 119.7939,
+   "aware_discounted": -1.0161,
+   "naive_discounted": -63.762,
+   "price_discounted": 62.7459,
+   "aware_steps": 26.278,
+   "naive_steps": 17.8745
+  },
+  {
+   "slip": 0.3,
+   "aware_return": 65.7256,
+   "naive_return": -72.6474,
+   "price": 138.3731,
+   "aware_discounted": -1.3598,
+   "naive_discounted": -72.6335,
+   "price_discounted": 71.2737,
+   "aware_steps": 26.8139,
+   "naive_steps": 18.7711
+  },
+  {
+   "slip": 0.325,
+   "aware_return": 63.5246,
+   "naive_return": -92.0126,
+   "price": 155.5372,
+   "aware_discounted": -1.9458,
+   "naive_discounted": -81.7136,
+   "price_discounted": 79.7678,
+   "aware_steps": 27.2886,
+   "naive_steps": 19.7387
+  },
+  {
+   "slip": 0.35,
+   "aware_return": 60.8843,
+   "naive_return": -113.1003,
+   "price": 173.9846,
+   "aware_discounted": -2.5867,
+   "naive_discounted": -91.026,
+   "price_discounted": 88.4393,
+   "aware_steps": 27.9143,
+   "naive_steps": 20.7861
+  },
+  {
+   "slip": 0.375,
+   "aware_return": 57.7645,
+   "naive_return": -136.1756,
+   "price": 193.94,
+   "aware_discounted": -3.2668,
+   "naive_discounted": -100.595,
+   "price_discounted": 97.3282,
+   "aware_steps": 28.6866,
+   "naive_steps": 21.9233
+  },
+  {
+   "slip": 0.4,
+   "aware_return": 54.1103,
+   "naive_return": -161.5495,
+   "price": 215.6598,
+   "aware_discounted": -3.9718,
+   "naive_discounted": -110.4465,
+   "price_discounted": 106.4747,
+   "aware_steps": 29.6066,
+   "naive_steps": 23.1621
+  }
+ ]
+}

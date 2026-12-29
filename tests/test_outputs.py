@@ -17,6 +17,14 @@ def test_uncertainty_and_check_reproduce():
     assert experiments.uncertainty() == r["uncertainty"]
     assert experiments.lab_world() == r["lab_world"]
     assert experiments.tolerance() == r["tolerance"]
+    assert experiments.price() == r["price"]
+
+
+def test_price_of_a_wrong_model():
+    rows = saved()["price"]["rows"]
+    assert rows[0]["price"] == 0
+    assert all(r["price_discounted"] >= 0 for r in rows)  # the aware planner is optimal for what it maximises
+    assert [r["price"] for r in rows[3:]] == sorted(r["price"] for r in rows[3:])
 
 
 def test_saved_numbers_used_in_the_readme():

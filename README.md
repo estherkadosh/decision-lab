@@ -47,6 +47,19 @@ from the pits and pays for it in steps.
 
 ![Routes of the two planners](docs/routes.svg)
 
+### 2b. The price of a wrong model, as one number
+
+`python -m decision_lab` also writes `results/price.json`: the expected reward of the planner that knows the slip rate minus
+that of the planner that assumes none, solved exactly (−1 per move, −100 per pit visit, +100 at the goal, no discount).
+
+| Slip rate | 0% | 5% | 7.5% | 10% | 20% | 30% | 40% |
+|---|---|---|---|---|---|---|---|
+| Price, reward points | 0 | -0 | 24 | 34 | 74 | 138 | 216 |
+
+Up to 5% both take the shortcut and the price is zero. At 7.5% the informed planner switches to the detour and the price jumps
+to 24 points; from there it grows by about 7 points per point of slip rate. Both planners maximise the reward
+discounted by γ = 0.9, so at 5% the informed one keeps the shortcut although the detour would earn more without discounting.
+
 ### 3. Learning the route without the model
 
 The six settings of my original runs: a move succeeds with p = 1 or 0.8 (otherwise the agent stays), discount γ = 0.1, 0.5 or 0.9.

@@ -60,6 +60,27 @@ def uncertainty():
             "naive": "value iteration on the same world with no slips, then run in the slippery world", "rows": rows}
 
 
+# 2b- The price of a wrong model: expected reward lost by the planner that ignores slips, one number per slip rate
+PRICE_SLIPS = [round(0.025 * k, 3) for k in range(17)]  # 0 to 0.4
+
+
+def price():
+    base = world.load(ROOT / "configs/cliff.json")
+    _, naive, _ = _plan(base)
+    rows = []
+    for slip in PRICE_SLIPS:
+        m = base.with_(noise=world.Noise.slippery(slip))
+        _, aware, _ = _plan(m)
+        ra, rn = planning.expected_return(m, aware), planning.expected_return(m, naive)
+        da, dn = planning.expected_return(m, aware, m.gamma), planning.expected_return(m, naive, m.gamma)
+        rows.append({"slip": slip, "aware_return": _finite(ra), "naive_return": _finite(rn), "price": _finite(ra - rn),
+                     "aware_discounted": round(da, 4), "naive_discounted": round(dn, 4), "price_discounted": round(da - dn, 4),
+                     "aware_steps": _finite(planning.expected_steps(m, aware)), "naive_steps": _finite(planning.expected_steps(m, naive))})
+    return {"world": "cliff.json", "reward": "-1 per move, -100 per pit visit (the agent goes on), +100 at the goal",
+            "price": "expected undiscounted reward of the planner that knows the slip rate minus that of the one that assumes none",
+            "price_discounted": "the same with gamma 0.9, the quantity both planners maximise", "rows": rows}
+
+
 # 3- Learning: the six original settings, 20 seeds each, against the planner
 def _learning_setting(base, p, gamma, episodes=200):
     m = base.with_(gamma=gamma, noise=world.Noise(success=p, stay=round(1 - p, 10)))
@@ -152,7 +173,7 @@ def lab_world():
 def run_all(out=ROOT / "results"):
     out.mkdir(exist_ok=True)
     done = {}
-    for name, fn in (("check", check), ("uncertainty", uncertainty), ("learning", learning_runs), ("tolerance", tolerance),
+    for name, fn in (("check", check), ("uncertainty", uncertainty), ("price", price), ("learning", learning_runs), ("tolerance", tolerance),
                      ("agent_fix", agent_fix), ("lab_world", lab_world)):
         data = fn()
         (out / f"{name}.json").write_text(json.dumps(data, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")

@@ -62,3 +62,12 @@ def test_original_tolerance_stops_too_early_at_low_discount(m):
     tight, _ = solve(low, epsilon=1e-9)
     assert planning.expected_steps(low, loose) == float("inf")
     assert planning.expected_steps(low, tight) == pytest.approx(22.5)
+
+
+def test_expected_return_on_a_sure_route():
+    from pathlib import Path
+    m = world.load(Path(__file__).resolve().parent.parent / "configs/cliff.json")
+    U, _ = planning.value_iteration(m)
+    policy = planning.best_policy(m, U)
+    steps = planning.expected_steps(m, policy)
+    assert planning.expected_return(m, policy) == pytest.approx(m.goal_reward + m.step_reward * steps)
